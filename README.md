@@ -43,7 +43,10 @@ It is designed for developers who want to create web UIs, static sites, and simp
 
 1.  **Install Syqlorix:**
     ```bash
-    pip install syqlorix
+    git clone https://github.com/marqbritt/Syqlorix.git
+    cd syglorix
+    python3 -m venv .venv
+    pip install -e .
     ```
 
 2.  **Create a file `app.py`:**
