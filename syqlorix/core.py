@@ -341,6 +341,7 @@ class Comment(Node):
         content = "".join(str(c) for c in self.children)
         return f"{pad}<!-- {content} -->" + ("\n" if pretty else "")
 
+
 class head(Node):
     pass
 
@@ -957,7 +958,7 @@ input_ = globals()['input']
 
 doc = Syqlorix()
 
-# I only use this when I want to add some customs that are requested      
+# I only use this when I want to add some customs that are requested
 __all__ = [
     'Node', 'Syqlorix', 'Component', 'Comment', 'Request', 'Blueprint', 'redirect',
     'head', 'body', 'style', 'script',
